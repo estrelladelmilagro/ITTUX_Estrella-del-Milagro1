@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecNM Campus Tuxtepec</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <!-- Tu archivo CSS personalizado -->
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+<body class="bg-white">
+
+<!-- ========================================== -->
+    <!-- 1. FRANJA SUPERIOR COLOR VINO              -->
+    <!-- ========================================== -->
+    <div class="text-white px-4 py-2 d-flex justify-content-between align-items-center" style="background-color: #691C32;">
+        
+        <!-- Logo de México -->
+        <div>
+            <img src="logo_blanco.svg" alt="Gobierno de México" style="height: 35px; width: auto;">
+        </div>
+        
+        <!-- Enlaces de Trámites y Gobierno -->
+        <div class="d-flex align-items-center gap-3">
+            <a href="#" class="text-white text-decoration-none fw-semibold" style="font-size: 0.9rem;">Trámites</a>
+            <a href="#" class="text-white text-decoration-none fw-semibold" style="font-size: 0.9rem;">Gobierno</a>
+            <a href="#" class="text-white text-decoration-none"><i class="bi bi-search" style="font-size: 1rem;"></i></a>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 2. FRANJA BLANCA (DOS FILAS EXACTAS)       -->
+    <!-- ========================================== -->
+    <div class="container-fluid px-4 bg-white border-bottom shadow-sm pt-3 pb-3">
+        
+        <!-- FILA SUPERIOR: Logos a la izquierda | Herramientas y Accesibilidad a la derecha -->
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+            
+            <!-- Izquierda: Logos institucionales y línea -->
+            <div class="d-flex align-items-center gap-3">
+                <div>
+                    <img src="SEP_logo.png" alt="Secretaría de Educación Pública" style="height: 50px; width: auto;">
+                </div>
+                <!-- Línea vertical divisoria -->
+                <div class="border-start" style="height: 50px; border-color: #b38e5d !important; opacity: 0.8;"></div>
+                <div>
+                    <img src="Logo-TecNM.png" alt="Tecnológico Nacional de México" style="height: 60px; width: auto;">
+                </div>
+            </div>
+
+            <!-- Derecha: Iconos de herramientas, idiomas y tamaños de texto -->
+            <div class="d-flex align-items-center gap-2 flex-wrap text-secondary">
+                
+                <!-- Herramientas (Círculos azules con iconos blancos) -->
+                <div class="d-flex gap-1">
+                    <a href="https://globalpage-prod.webex.com/join..." class="text-white d-flex justify-content-center align-items-center text-decoration-none shadow-sm" style="width: 26px; height: 26px; background-color: #1b396b; border-radius: 50%;" target="_blank" title="Microsoft Teams">
+                        <i class="bi bi-microsoft-teams" style="font-size: 0.8rem;"></i>
+                    </a>
+                    <a href="https://login.microsoftonline.com/?whr=tecnm.mx" class="text-white d-flex justify-content-center align-items-center text-decoration-none shadow-sm" style="width: 26px; height: 26px; background-color: #1b396b; border-radius: 50%;" target="_blank" title="Correo Institucional">
+                        <i class="bi bi-envelope-fill" style="font-size: 0.8rem;"></i>
+                    </a>
+                    <a href="pdf/Calendario_Academico_2019-2020.pdf" class="text-white d-flex justify-content-center align-items-center text-decoration-none shadow-sm" style="width: 26px; height: 26px; background-color: #1b396b; border-radius: 50%;" target="_blank" title="Calendario Académico">
+                        <i class="bi bi-calendar-event-fill" style="font-size: 0.8rem;"></i>
+                    </a>
+                </div>
+
+                <!-- Banderas Redondeadas -->
+                <div class="d-flex gap-1 ms-1">
+                    <a href="index?idioma=mandarin#googtrans(es|zh-CN)" title="Chino">
+                        <img src="https://flagcdn.com/w80/cn.png" alt="Chino" style="width: 26px; height: 26px; border-radius: 50%; object-fit: cover;">
+                    </a>
+                    <a href="index?idioma=ingles#googtrans(es|en)" title="Inglés">
+                        <img src="https://flagcdn.com/w80/us.png" alt="Inglés" style="width: 26px; height: 26px; border-radius: 50%; object-fit: cover;">
+                    </a>
+                    <a href="index?idioma=frances#googtrans(es|fr)" title="Francés">
+                        <img src="https://flagcdn.com/w80/fr.png" alt="Francés" style="width: 26px; height: 26px; border-radius: 50%; object-fit: cover;">
+                    </a>
+                    <a href="index?idioma=espanol#googtrans(es|es)" title="Español">
+                        <img src="https://flagcdn.com/w80/mx.png" alt="Español" style="width: 26px; height: 26px; border-radius: 50%; object-fit: cover;">
+                    </a>
+                </div>
+
+                <!-- Accesibilidad (Círculos azules con iconos blancos) -->
+                <div class="d-flex gap-1 ms-1">
+                    <a href="#" class="text-white d-flex justify-content-center align-items-center text-decoration-none shadow-sm" style="width: 26px; height: 26px; background-color: #1b396b; border-radius: 50%;" title="Accesibilidad">
+                        <i class="bi bi-universal-access" style="font-size: 0.9rem;"></i>
+                    </a>
+                    <a href="#" class="text-white d-flex justify-content-center align-items-center text-decoration-none shadow-sm" style="width: 26px; height: 26px; background-color: #1b396b; border-radius: 50%;" title="Contraste">
+                        <i class="bi bi-circle-half" style="font-size: 0.8rem;"></i>
+                    </a>
+                </div>
+
+                <!-- Tamaños de texto (Links simples) -->
+                <div class="d-flex gap-2 ms-2 align-items-center">
+                    <a href="#" class="text-decoration-none fw-bold text-dark" style="font-size: 0.85rem;">A+</a>
+                    <a href="#" class="text-decoration-none fw-bold text-dark" style="font-size: 0.85rem;">A-</a>
+                    <a href="#" class="text-decoration-none fw-bold text-dark" style="font-size: 0.85rem;">A</a>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- FILA INFERIOR: Buscador a la izquierda | Enlaces a la derecha -->
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 mt-3 pt-3 border-top border-light">
+            
+            <!-- Buscador -->
+            <div class="input-group" style="max-width: 240px;">
+                <input type="text" class="form-control form-control-sm border-secondary" placeholder="Buscar">
+                <button class="btn btn-outline-secondary btn-sm" type="button">
+                    <i class="bi bi-search"></i>
+                </button>
+            </div>
+
+            <!-- Menú de la franja blanca -->
+            <div class="d-flex flex-wrap gap-4 text-secondary align-items-center" style="font-size: 0.95rem;">
+                <div class="dropdown">
+                    <a href="#" class="text-decoration-none text-dark fw-semibold dropdown-toggle" data-bs-toggle="dropdown">Alumnos</a>
+                    <ul class="dropdown-menu shadow border-0">
+                        <li><a class="dropdown-item py-2" href="#">Información Estudiantil</a></li>
+                    </ul>
+                </div>
+                
+                <div class="dropdown">
+                    <a href="#" class="text-decoration-none text-dark fw-semibold dropdown-toggle" data-bs-toggle="dropdown">Académicos</a>
+                    <ul class="dropdown-menu shadow border-0">
+                        <li><a class="dropdown-item py-2" href="#">Personal Docente</a></li>
+                    </ul>
+                </div>
+                
+                <div class="dropdown">
+                    <a href="#" class="text-decoration-none text-dark fw-semibold dropdown-toggle" data-bs-toggle="dropdown">Egresados</a>
+                    <ul class="dropdown-menu shadow border-0">
+                        <li><a class="dropdown-item py-2" href="#">Bolsa de Trabajo</a></li>
+                    </ul>
+                </div>
+                
+                <div class="dropdown">
+                    <a href="#" class="text-decoration-none text-dark fw-semibold dropdown-toggle" data-bs-toggle="dropdown">Protección de Datos Personales</a>
+                    <ul class="dropdown-menu shadow border-0">
+                        <li><a class="dropdown-item py-2" href="#">Aviso de Privacidad</a></li>
+                    </ul>
+                </div>
+                
+                <a href="#" class="text-decoration-none text-dark fw-semibold dropdown-toggle">Transparencia TecNM</a>
+            </div>
+        </div>
+
+    </div>
+
+ <!-- ========================================== -->
+        <!-- 3. NAVBAR PRINCIPAL AZUL MARINO            -->
+        <!-- ========================================== -->
+        <nav class="navbar navbar-expand-lg navbar-dark shadow-sm" style="background-color: #1b396b; min-height: 70px; font-size: 1.8rem;">
+            <div class="container-fluid px-4">
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav align-items-lg-center gap-1 w-100 justify-content-between">
+                        
+                        <li class="nav-item">
+                            <a class="nav-link px-2 text-center text-white fw-bold" href="#"><i class="bi bi-house-fill fs-4"></i></a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle px-2 text-white fw-bold" href="#" data-bs-toggle="dropdown">Conócenos</a>
+                            <ul class="dropdown-menu shadow border-0" style="background-color: #1b396b;">
+                                <li><a class="dropdown-item py-2 text-white" href="#">Misión y Visión</a></li>
+                                <li><a class="dropdown-item py-2 text-white" href="#">Nuestra Historia</a></li>
+                                <li><a class="dropdown-item py-2 text-white" href="#">Organigrama</a></li>
+                                <li><a class="dropdown-item py-2 text-white" href="#">Encuentro Regional de Escoltas y Bandas</a></li>
+                                <li><a class="dropdown-item py-2 text-white" href="#">Repositorio</a></li>
+                                <li><a class="dropdown-item py-2 text-white" href="#">Bienestar Psicosocial</a></li>
+                                <li><a class="dropdown-item py-2 text-white" href="#">Preguntas Frecuentes</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle px-2 text-white fw-bold" href="#" data-bs-toggle="dropdown">Admision</a>
+                            <ul class="dropdown-menu shadow border-0" style="background-color: #1b396b;">
+                                <li><a class="dropdown-item py-2 text-white" href="#">Convocatoria</a></li>
+                                <li><a class="dropdown-item py-2 text-white" href="#">Proceso de Selección</a></li>
+                            </ul>
+                        </li>
+
+                       <!-- Única sección de Reglamentos correcta -->
+                        <li class="nav-item dropdown">
+                            <!-- Nota: Si quieres que el botón principal te lleve a la página al darle clic, quita el data-bs-toggle y pon el link aquí -->
+                            <a class="nav-link dropdown-toggle px-2 text-white fw-bold" href="#" data-bs-toggle="dropdown">Reglamentos</a>
+                            <ul class="dropdown-menu shadow border-0" style="background-color: #1b396b; border-radius: 4px;">
+                                <!-- AQUÍ PONES EL NOMBRE DE TU ARCHIVO, por ejemplo: reglamentos.html -->
+                                <li><a class="dropdown-item py-2 text-white" href="reglamentos.html">Reglamentos Internos</a></li>
+                                <li><a class="dropdown-item py-2 text-white" href="#">Documentos Administrativos</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle px-2 text-white fw-bold" href="#" data-bs-toggle="dropdown">Investigación</a>
+                            <ul class="dropdown-menu shadow border-0" style="background-color: #1b396b;">
+                                <li><a class="dropdown-item py-2 text-white" href="#">Publicaciones</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle px-2 text-white fw-bold" href="#" data-bs-toggle="dropdown">SGC</a>
+                            <ul class="dropdown-menu shadow border-0" style="background-color: #1b396b;">
+                                <li><a class="dropdown-item py-2 text-white" href="#">Presentacion SGC</a></li>
+                                <li><a class="dropdown-item py-2 text-white d-flex justify-content-between align-items-center" href="#">Quejas <i class="bi bi-caret-right-fill"></i></a></li>
+                                <li><a class="dropdown-item py-2 text-white" href="#">Buzon de Quejas</a></li>
+                                <li><a class="dropdown-item py-2 text-white" href="#">Tutorial Buzon de Quejas</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link px-2 text-center lh-sm text-white fw-bold" href="#">E-<br>Mail</a></li>
+                        <li class="nav-item"><a class="nav-link px-2 text-white fw-bold" href="#">Moodle</a></li>
+                        <li class="nav-item"><a class="nav-link px-2 text-center lh-sm text-white fw-bold" href="#">E-<br>Libro</a></li>
+                        <li class="nav-item"><a class="nav-link px-2 text-white fw-bold" href="#">Certificación</a></li>
+                        <li class="nav-item"><a class="nav-link px-2 text-center lh-sm text-white fw-bold" href="#">Pago En<br>Linea</a></li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+ <!-- ========================================== -->
+    <!-- 4. BANNER: CARRUSEL DE IMÁGENES            -->
+    <!-- ========================================== -->
+    <div id="bannerCarousel" class="carousel slide" data-bs-ride="carousel" style="min-height: 425px; background-color: #f8f9fa;">
+        
+        <!-- Indicadores de puntos inferiores -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+            <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+        </div>
+
+        <!-- Contenedor de las diapositivas -->
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="IRC25.jpg" class="d-block w-100" alt="Informe de Rendición de Cuentas 2025" style="max-height: 480px; object-fit: cover;">
+            </div>
+            <!-- Puedes agregar más imágenes duplicando el siguiente bloque cambiando la ruta -->
+            <div class="carousel-item">
+                <img src="baner2.jpg" class="d-block w-100" alt="Banner 2" style="max-height: 480px; object-fit: cover;">
+            </div>
+            <div class="carousel-item">
+                <img src="baner3.jpg" class="d-block w-100" alt="Banner 3" style="max-height: 480px; object-fit: cover;">
+            </div>
+            <div class="carousel-item">
+                <img src="baner4.jpg" class="d-block w-100" alt="Banner 4" style="max-height: 480px; object-fit: cover;">
+            </div>
+            <div class="carousel-item">
+                <img src="baner1.jpg" class="d-block w-100" alt="Banner 5" style="max-height: 480px; object-fit: cover;">
+            </div>
+        </div>
+
+        <!-- Controles de siguiente y anterior -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#bannerCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#bannerCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- 5. SECCIÓN COMUNICACIÓN                    -->
+    <!-- ========================================== -->
+    <section class="container py-5 my-4">
+        
+        <!-- Título de la sección -->
+        <div class="text-center mb-5">
+            <h2 class="fw-normal text-secondary" style="font-size: 3.5rem;">Comunicación</h2>
+        </div>
+
+        <!-- Contenedor principal con flechas y tarjetas -->
+        <div class="position-relative px-md-5">
+            
+            <!-- Flecha Izquierda -->
+            <button class="position-absolute start-0 top-50 translate-middle-y border-0 bg-transparent text-secondary fs-1 z-3" style="margin-left: -15px;" aria-label="Anterior">
+                <i class="bi bi-chevron-left"></i>
+            </button>
+
+            <!-- Fila de Tarjetas -->
+            <div class="row row-cols-1 row-cols-md-4 g-4 align-items-stretch">
+                
+                <!-- Tarjeta 1 -->
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm rounded-0">
+                        <div class="position-relative">
+                            <img src="11.png" class="card-img-top rounded-0" alt="Tecnológico de Tuxtepec" style="height: 160px; object-fit: cover;">
+                            <span class="position-absolute bottom-0 start-0 text-white px-2 py-1 fw-bold small" style="background-color: #1b396b; font-size: 0.85rem;">18 AGO</span>
+                        </div>
+                        <div class="card-body d-flex flex-column justify-content-between p-3">
+                            <p class="card-text text-secondary" style="font-size: 0.95rem; line-height: 1.4;">
+                                El Tecnologico de Tuxtepec se Prepara para Recibir Nuestros Estudiantes.
+                            </p>
+                            <a href="#" class="text-decoration-none fw-bold text-uppercase mt-3" style="color: #b38e5d; font-size: 0.85rem;">LEER MÁS</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2 -->
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm rounded-0">
+                        <div class="position-relative">
+                            <img src="22.png" class="card-img-top rounded-0" alt="Equipamiento Nueva Extensión Loma Bonita" style="height: 160px; object-fit: cover;">
+                            <span class="position-absolute bottom-0 start-0 text-white px-2 py-1 fw-bold small" style="background-color: #1b396b; font-size: 0.85rem;">22 AGO</span>
+                        </div>
+                        <div class="card-body d-flex flex-column justify-content-between p-3">
+                            <p class="card-text text-secondary" style="font-size: 0.95rem; line-height: 1.4;">
+                                Equipamiento Nuevo para la Extension de Loma Bonita.
+                            </p>
+                            <a href="#" class="text-decoration-none fw-bold text-uppercase mt-3" style="color: #b38e5d; font-size: 0.85rem;">LEER MÁS</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 3 -->
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm rounded-0">
+                        <div class="position-relative">
+                            <img src="33.png" class="card-img-top rounded-0" alt="Inicio Presencial Modalidad Escolarizada Sabatina" style="height: 160px; object-fit: cover;">
+                            <span class="position-absolute bottom-0 start-0 text-white px-2 py-1 fw-bold small" style="background-color: #1b396b; font-size: 0.85rem;">22 AGO</span>
+                        </div>
+                        <div class="card-body d-flex flex-column justify-content-between p-3">
+                            <p class="card-text text-secondary" style="font-size: 0.95rem; line-height: 1.4;">
+                                INICIO PRESENCIAL DE LA MODALIDAD ESCOLARIZADA SABATINA.
+                            </p>
+                            <a href="#" class="text-decoration-none fw-bold text-uppercase mt-3" style="color: #b38e5d; font-size: 0.85rem;">LEER MÁS</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 4 -->
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm rounded-0">
+                        <div class="position-relative">
+                            <img src="44.png" class="card-img-top rounded-0" alt="Fechas para Recepción de Documentos" style="height: 160px; object-fit: cover;">
+                            <span class="position-absolute bottom-0 start-0 text-white px-2 py-1 fw-bold small" style="background-color: #1b396b; font-size: 0.85rem;">25 AGO</span>
+                        </div>
+                        <div class="card-body d-flex flex-column justify-content-between p-3">
+                            <p class="card-text text-secondary" style="font-size: 0.95rem; line-height: 1.4;">
+                                Fechas para Recepción de Documentos Correspondientes a la Elaboración del Certificado.
+                            </p>
+                            <a href="#" class="text-decoration-none fw-bold text-uppercase mt-3" style="color: #b38e5d; font-size: 0.85rem;">LEER MÁS</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Flecha Derecha -->
+            <button class="position-absolute end-0 top-50 translate-middle-y border-0 bg-transparent text-secondary fs-1 z-3" style="margin-right: -15px;" aria-label="Siguiente">
+                <i class="bi bi-chevron-right"></i>
+            </button>
+
+        </div>
+
+        <!-- Indicadores de puntos inferiores -->
+        <div class="d-flex justify-content-center align-items-center gap-2 mt-4">
+            <span class="rounded-circle bg-secondary opacity-50" style="width: 8px; height: 8px;"></span>
+            <span class="rounded-circle bg-secondary opacity-50" style="width: 8px; height: 8px;"></span>
+            <span class="rounded-circle bg-secondary opacity-50" style="width: 8px; height: 8px;"></span>
+            <span class="rounded-circle bg-secondary opacity-50" style="width: 8px; height: 8px;"></span>
+            <span class="rounded-circle bg-secondary opacity-50" style="width: 8px; height: 8px;"></span>
+            <span class="rounded-circle bg-danger" style="width: 10px; height: 10px;"></span>
+            <span class="rounded-circle bg-secondary opacity-50" style="width: 8px; height: 8px;"></span>
+            <span class="rounded-circle bg-secondary opacity-50" style="width: 8px; height: 8px;"></span>
+            <span class="rounded-circle bg-secondary opacity-50" style="width: 8px; height: 8px;"></span>
+            <span class="rounded-circle bg-secondary opacity-50" style="width: 8px; height: 8px;"></span>
+        </div>
+
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 6. SECCIÓN SÍGUENOS (VIDEOS Y REDES)       -->
+    <!-- ========================================== -->
+    <section class="container py-5 my-4">
+        
+        <!-- Título de la sección -->
+        <div class="text-center mb-5">
+            <h2 class="fw-normal text-secondary" style="font-size: 3.5rem;">Síguenos</h2>
+        </div>
+
+        <!-- Contenedor de las dos columnas de redes/videos -->
+        <div class="row justify-content-center g-4">
+            
+            <!-- COLUMNA 1: Reproductor de YouTube (Somos TecNM) -->
+            <div class="col-md-5">
+                <div class="card border shadow-sm rounded-0 h-100 bg-dark text-white">
+                    <div class="p-2 bg-black d-flex align-items-center justify-content-between border-bottom border-secondary">
+                        <div class="d-flex align-items-center gap-2">
+                            <div class="bg-secondary rounded-circle d-flex align-items-center justify-content-center" style="width: 32px; height: 32px;">
+                                <i class="bi bi-play-fill fs-5 text-white"></i>
+                            </div>
+                            <div>
+                                <h6 class="mb-0 fw-bold" style="font-size: 0.9rem;">Somos TecNM | Video Institucional</h6>
+                                <small class="text-muted" style="font-size: 0.75rem;">Tecnológico Nacional de México</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ratio ratio-16x9 bg-black position-relative">
+                        <iframe src="https://www.youtube.com/embed/1fysHX-IgHo" title="Somos TecNM | Video Institucional" allowfullscreen class="border-0"></iframe>
+                    </div>
+
+                    <div class="p-2 bg-black d-flex justify-content-between align-items-center">
+                        <div class="d-flex gap-3 text-muted fs-6">
+                            <i class="bi bi-clock"></i>
+                            <i class="bi bi-info-circle"></i>
+                        </div>
+                        <a href="https://youtu.be/1fysHX-IgHo" target="_blank" class="text-white text-decoration-none small d-flex align-items-center gap-1 bg-dark px-2 py-1 rounded border border-secondary">
+                            Mirar en <span class="text-danger fw-bold">YouTube</span> <i class="bi bi-box-arrow-up-right" style="font-size: 0.7rem;"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- COLUMNA 2: Publicación de Facebook (Gaceta TecNM) -->
+            <div class="col-md-5">
+                <div class="card border shadow-sm rounded-0 h-100 bg-white">
+                    <div class="p-3 bg-light border-bottom d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center gap-2">
+                            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center fw-bold" style="width: 38px; height: 38px; font-size: 0.9rem;">
+                                TN
+                            </div>
+                            <div>
+                                <h6 class="mb-0 fw-bold text-dark" style="font-size: 0.9rem;">Tecnológico Nacional de Mé...</h6>
+                                <small class="text-muted" style="font-size: 0.75rem;">286,563 seguidores</small>
+                            </div>
+                        </div>
+                        <a href="https://www.facebook.com/photo.php?fbid=1553223933273371&set=a.541815391080902&type=3&ref=embed_page" target="_blank" class="btn btn-sm btn-light border fw-semibold text-secondary px-3" style="font-size: 0.8rem;">
+                            <i class="bi bi-facebook text-primary"></i> Seguir página
+                        </a>
+                    </div>
+
+                    <div class="p-3 text-center bg-white d-flex flex-column align-items-center justify-content-center flex-grow-1">
+                        <div class="border p-2 shadow-sm mb-3 bg-light" style="max-width: 240px;">
+                            <img src="img/comunicacion/gaceta_preview.jpg" alt="Gaceta TecNM" class="img-fluid mb-2" style="max-height: 220px; object-fit: cover;">
+                            <div class="d-flex align-items-center justify-content-between text-start">
+                                <span class="badge bg-secondary text-white" style="font-size: 0.65rem;">GACETA TECNM</span>
+                                <i class="bi bi-qr-code text-muted"></i>
+                            </div>
+                        </div>
+                        <a href="https://www.facebook.com/photo.php?fbid=1553223933273371&set=a.541815391080902&type=3&ref=embed_page" target="_blank" class="btn btn-outline-primary btn-sm rounded-pill px-4 fw-bold">
+                            Ver publicación en Facebook <i class="bi bi-box-arrow-up-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 7. SECCIÓN SITIOS DE INTERÉS               -->
+    <!-- ========================================== -->
+    <section class="container py-5 my-4 border-top">
+        
+        <div class="text-center mb-4">
+            <h2 class="fw-normal text-secondary" style="font-size: 3rem;">Sitios de Interés</h2>
+        </div>
+
+        <div class="row row-cols-2 row-cols-md-3 row-cols-lg-6 gap-1 align-items-center justify-content-center text-center">
+            
+            <div class="col">
+                <a href="https://www.conacyt.gob.mx" target="_blank" class="text-decoration-none">
+                    <img src="CONACYT.png" alt="CONACYT" class="img-fluid grayscale-hover" style="max-height: 85px; object-fit: contain;">
+                </a>
+            </div>
+
+            <div class="col">
+                <a href="https://www.conricyt.mx" target="_blank" class="text-decoration-none">
+                    <img src="CONRICYT.png" alt="CONRICYT" class="img-fluid grayscale-hover" style="max-height: 75px; object-fit: contain;">
+                </a>
+            </div>
+
+            <div class="col">
+                <a href="https://home.inai.org.mx" target="_blank" class="text-decoration-none">
+                    <img src="INAI.png" alt="INAI" class="img-fluid grayscale-hover" style="max-height: 75px; object-fit: contain;">
+                </a>
+            </div>
+
+            <div class="col">
+                <a href="https://www.plataformadetransparencia.org.mx" target="_blank" class="text-decoration-none">
+                    <img src="PNT.png" alt="Plataforma Nacional de Transparencia" class="img-fluid grayscale-hover" style="max-height: 80px; object-fit: contain;">
+                </a>
+            </div>
+
+            <div class="col">
+                <a href="#" target="_blank" class="text-decoration-none">
+                    <img src="contraloria.png" alt="Contralores Sociales" class="img-fluid grayscale-hover" style="max-height: 85px; object-fit: contain;">
+                </a>
+            </div>
+
+            <div class="col">
+                <a href="#" target="_blank" class="text-decoration-none">
+                    <img src="igualdad.png" alt="Igualdad Laboral" class="img-fluid grayscale-hover" style="max-height: 90px; object-fit: contain;">
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Estilos para el efecto visual de Sitios de Interés -->
+    <style>
+        .grayscale-hover {
+            opacity: 0.85;
+            transition: opacity 0.3s ease;
+        }
+        .grayscale-hover:hover {
+            opacity: 1;
+        }
+    </style>
+
+    <!-- ========================================== -->
+    <!-- 8. PIE DE PÁGINA (FOOTER INSTITUCIONAL)    -->
+    <!-- ========================================== -->
+    <footer class="text-white mt-5">
+        
+        <!-- Bloque Superior (Azul Marino) -->
+        <div style="background-color: #1b396b;" class="pt-5 pb-4">
+            <div class="container-fluid px-5">
+                <div class="row align-items-start gx-4">
+                    
+                    <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                        <h3 class="fw-bold fs-4 mb-3 text-white">Dirección</h3>
+                        <p class="text-white mb-4" style="font-size: 0.95rem; line-height: 1.6;">
+                            Calzada Dr. Víctor Bravo Ahuja Num. 561, Col. Predio el Paraíso, C.P. 68350, San Juan Bautista Tuxtepec, Oaxaca
+                        </p>
+
+                        <h3 class="fw-bold fs-4 mb-3 text-white">Contacto</h3>
+                        <p class="text-white mb-2" style="font-size: 0.95rem;">
+                            <strong>Email:</strong> cyd_tuxtepec@tecnm.mx
+                        </p>
+                        <p class="text-white m-0" style="font-size: 0.95rem; line-height: 1.5;">
+                            <strong>Conmutador:</strong> 2878756191, 28752170, 2878751880 o 2878751044 Ext. 114
+                        </p>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+                        <h3 class="fw-bold fs-4 mb-3 text-white">Enlaces</h3>
+                        <ul class="list-unstyled d-flex flex-column gap-2 m-0 mb-4" style="font-size: 0.95rem;">
+                            <li><a href="#" class="text-white text-decoration-none hover-link">Portal de Obligaciones de Transparencia</a></li>
+                            <li><a href="#" class="text-white text-decoration-none hover-link">INAI</a></li>
+                            <li><a href="#" class="text-white text-decoration-none hover-link">Buzón de Sugerencias</a></li>
+                        </ul>
+                        <h3 class="fw-bold fs-5 mt-4 mb-2 text-white">Número de visitas</h3>
+                    </div>
+
+                    <div class="col-lg-6 col-md-12">
+                        <div class="card border-0 shadow-sm rounded-0 overflow-hidden w-100 position-relative">
+                            
+                            <div class="map-card-info bg-white shadow-sm p-3 position-absolute" style="top: 12px; left: 12px; z-index: 10; width: 270px; font-family: Roboto, Arial, sans-serif;">
+                                <div class="d-flex justify-content-between align-items-start">
+                                    <div>
+                                        <h6 class="fw-bold text-dark mb-1" style="font-size: 0.9rem;">TecNM - Campus Tuxtepec</h6>
+                                        <p class="text-muted mb-1" style="font-size: 0.75rem; line-height: 1.3;">Avenida Dr, Víctor Bravo Ahuja S/N, 5 de Mayo, 68350 San Juan Bautista Tuxtepec, Oax.</p>
+                                        <div class="d-flex align-items-center gap-1" style="font-size: 0.75rem;">
+                                            <span class="fw-bold text-dark">4.4</span>
+                                            <span class="text-warning">★★★★★</span>
+                                            <span class="text-muted">(256)</span>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex gap-1">
+                                        <a href="https://maps.app.goo.gl/" target="_blank" class="text-primary p-1" title="Ampliar mapa"><i class="bi bi-box-arrow-up-right"></i></a>
+                                        <a href="https://maps.google.com" target="_blank" class="text-primary p-1" title="Cómo llegar"><i class="bi bi-signpost-split"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div style="width: 100%; height: 280px;">
+                                <iframe 
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.956637372297!2d-96.12604602422534!3d18.103730882998633!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85c3f58728d7a18b%3A0xb35359a3528b8de3!2sTecnol%C3%B3gico%20Nacional%20de%20M%C3%A9xico%20Campus%20Tuxtepec!5e0!3m2!1ses!2smx!4v1700000000000!5m2!1ses!2smx" 
+                                    width="100%" 
+                                    height="100%" 
+                                    style="border:0;" 
+                                    allowfullscreen="" 
+                                    loading="lazy" 
+                                    referrerpolicy="no-referrer-when-downgrade">
+                                </iframe>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Bloque Inferior (Color Vino Oficial) -->
+        <div style="background-color: #691C32;" class="py-5">
+            <div class="container-fluid px-5">
+                <div class="row align-items-start gx-4">
+                    
+                    <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                        <img src="logo_blanco.svg" alt="Gobierno de México" style="height: 55px; width: auto;">
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 mb-4 mb-lg-0" style="font-size: 0.85rem;">
+                        <h4 class="fw-bold fs-6 mb-3 text-white">Enlaces</h4>
+                        <ul class="list-unstyled d-flex flex-column gap-1 m-0">
+                            <li><a href="#" class="text-white text-decoration-none hover-link">Declaración de la SAPG</a></li>
+                            <li><a href="#" class="text-white text-decoration-none hover-link">Marco jurídico</a></li>
+                            <li><a href="#" class="text-white text-decoration-none hover-link">Plataforma Nacional de Transparencia</a></li>
+                            <li><a href="#" class="text-white text-decoration-none hover-link">Transparencia proactiva</a></li>
+                            <li><a href="#" class="text-white text-decoration-none hover-link">Alerta</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 mb-4 mb-lg-0" style="font-size: 0.85rem;">
+                        <h4 class="fw-bold fs-6 mb-3 text-white">¿Qué es gob.mx?</h4>
+                        <p class="text-white mb-2" style="line-height: 1.4;">
+                            Es el portal único de trámites, información y participación ciudadana. <a href="#" class="text-white fw-bold text-decoration-underline">Leer más</a>
+                        </p>
+                        <ul class="list-unstyled d-flex flex-column gap-1 m-0 mt-3">
+                            <li><a href="#" class="text-white text-decoration-none hover-link">Portal de datos abiertos</a></li>
+                            <li><a href="#" class="text-white text-decoration-none hover-link">Declaración de accesibilidad</a></li>
+                            <li><a href="#" class="text-white text-decoration-none hover-link">Términos y Condiciones</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6" style="font-size: 0.85rem;">
+                        <h4 class="fw-bold fs-6 mb-3 text-white">Denuncia contra servidores públicos</h4>
+                        <h4 class="fw-bold fs-6 mb-2 text-white">Síguenos en</h4>
+                        <div class="d-flex gap-3 fs-5 mb-3">
+                            <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="text-white"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+                            <a href="#" class="text-white"><i class="bi bi-youtube"></i></a>
+                        </div>
+                        <div class="d-flex align-items-center gap-2">
+                            <span class="fs-2 fw-bold">079</span>
+                            <span style="line-height: 1.2;">Comunícate, estamos para ayudarte</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </footer>
+
+    <!-- Estilos generales del footer -->
+    <style>
+        .hover-link:hover {
+            text-decoration: underline !important;
+        }
+    </style>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

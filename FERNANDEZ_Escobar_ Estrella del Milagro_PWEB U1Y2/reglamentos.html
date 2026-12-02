@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convocatorias Publicadas - TecNM Campus Tuxtepec</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="mystyle.css">
+    <style>
+        .grayscale-hover { opacity: 0.85; transition: opacity 0.3s ease; }
+        .grayscale-hover:hover { opacity: 1; }
+        .hover-link:hover { text-decoration: underline !important; }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- 1. FRANJA SUPERIOR COLOR VINO -->
+    <div class="text-white px-4 d-flex justify-content-between align-items-center" style="background-color: #691C32; padding-top: 25px; padding-bottom: 25px;">
+        <div>
+            <img src="logo_blanco.svg" alt="Gobierno de México" style="height: 70px; width: auto;">
+        </div>
+        <div class="d-flex align-items-center gap-4">
+            <a href="#" class="text-white text-decoration-none fs-2 fw-semibold">Trámites</a>
+            <a href="#" class="text-white text-decoration-none fs-2 fw-semibold">Gobierno</a>
+            <a href="#" class="text-white text-decoration-none fs-4"><i class="bi bi-search"></i></a>
+        </div>
+    </div>
+
+    <!-- 2. FRANJA BLANCA -->
+    <div class="container-fluid px-4 bg-white shadow-sm" style="padding-top: 0px; padding-bottom: 30px;">
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-1">
+            
+            <div class="d-flex align-items-center gap-3">
+                <div><img src="SEP_logo.png" alt="SEP" style="height: 70px; width: auto;"></div>
+                <div class="border-start" style="height: 70px; border-color: #b38e5d !important; opacity: 0.8;"></div>
+                <div><img src="Logo-TecNM.png" alt="TecNM" style="height: 90px; width: auto;"></div>
+            </div>
+
+            <!-- Iconos y Banderas Corregidos -->
+            <div class="d-flex align-items-center gap-2 flex-wrap text-secondary">
+                <div class="d-flex gap-1">
+                    <a href="https://globalpage-prod.webex.com/join..." class="text-white d-flex justify-content-center align-items-center text-decoration-none shadow-sm" style="width: 30px; height: 30px; background-color: #1b396b; border-radius: 50%;" target="_blank" title="Microsoft Teams">
+                        <i class="bi bi-microsoft-teams" style="font-size: 0.9rem;"></i>
+                    </a>
+                    <a href="https://login.microsoftonline.com/?whr=tecnm.mx" class="text-white d-flex justify-content-center align-items-center text-decoration-none shadow-sm" style="width: 30px; height: 30px; background-color: #1b396b; border-radius: 50%;" target="_blank" title="Correo Institucional">
+                        <i class="bi bi-envelope-fill" style="font-size: 0.9rem;"></i>
+                    </a>
+                    <a href="pdf/Calendario_Academico_2019-2020.pdf" class="text-white d-flex justify-content-center align-items-center text-decoration-none shadow-sm" style="width: 30px; height: 30px; background-color: #1b396b; border-radius: 50%;" target="_blank" title="Calendario Académico">
+                        <i class="bi bi-calendar-event-fill" style="font-size: 0.9rem;"></i>
+                    </a>
+                </div>
+
+                <div class="d-flex gap-1 ms-1">
+                    <a href="index?idioma=mandarin#googtrans(es|zh-CN)"><img src="https://flagcdn.com/w80/cn.png" style="width: 30px; height: 30px; border-radius: 50%; object-fit: cover;"></a>
+                    <a href="index?idioma=ingles#googtrans(es|en)"><img src="https://flagcdn.com/w80/us.png" style="width: 30px; height: 30px; border-radius: 50%; object-fit: cover;"></a>
+                    <a href="index?idioma=frances#googtrans(es|fr)"><img src="https://flagcdn.com/w80/fr.png" style="width: 30px; height: 30px; border-radius: 50%; object-fit: cover;"></a>
+                    <a href="index?idioma=espanol#googtrans(es|es)"><img src="https://flagcdn.com/w80/mx.png" style="width: 30px; height: 30px; border-radius: 50%; object-fit: cover;"></a>
+                </div>
+
+                <div class="d-flex gap-1 ms-1">
+                    <a href="#" class="text-white d-flex justify-content-center align-items-center text-decoration-none shadow-sm" style="width: 30px; height: 30px; background-color: #1b396b; border-radius: 50%;"><i class="bi bi-universal-access" style="font-size: 1rem;"></i></a>
+                    <a href="#" class="text-white d-flex justify-content-center align-items-center text-decoration-none shadow-sm" style="width: 30px; height: 30px; background-color: #1b396b; border-radius: 50%;"><i class="bi bi-circle-half" style="font-size: 0.9rem;"></i></a>
+                </div>
+
+                <div class="d-flex gap-2 ms-3 align-items-center">
+                    <a href="#" class="text-decoration-none fw-bold text-dark" style="font-size: 0.95rem;">A+</a>
+                    <a href="#" class="text-decoration-none fw-bold text-dark" style="font-size: 0.95rem;">A-</a>
+                    <a href="#" class="text-decoration-none fw-bold text-dark" style="font-size: 0.95rem;">A</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 pt-4">
+            <div class="input-group" style="max-width: 280px;">
+                <input type="text" class="form-control form-control-sm border-secondary" placeholder="Buscar">
+                <button class="btn btn-outline-secondary btn-sm" type="button"><i class="bi bi-search"></i></button>
+            </div>
+            <div class="d-flex flex-wrap gap-4 text-secondary align-items-center" style="font-size: 1.1rem;">
+                <a href="#" class="text-decoration-none text-dark fw-semibold dropdown-toggle">Alumnos</a>
+                <a href="#" class="text-decoration-none text-dark fw-semibold dropdown-toggle">Académicos</a>
+                <a href="#" class="text-decoration-none text-dark fw-semibold dropdown-toggle">Egresados</a>
+                <a href="#" class="text-decoration-none text-dark fw-semibold dropdown-toggle">Protección de Datos Personales</a>
+                <a href="#" class="text-decoration-none text-dark fw-semibold dropdown-toggle">Transparencia TecNM</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. NAVBAR AZUL MARINO -->
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm" style="background-color: #1b396b; min-height: 50px;">
+        <div class="container-fluid px-4">
+            <div class="collapse navbar-collapse w-100 justify-content-center" id="menuPrincipal">
+                <ul class="navbar-nav gap-3 fs-6">
+                    <li class="nav-item"><a class="nav-link text-white fw-bold" href="index.html"><i class="bi bi-house-fill"></i> Conócenos</a></li>
+                    <li class="nav-item"><a class="nav-link text-white fw-bold" href="#">Admision</a></li>
+                    <li class="nav-item"><a class="nav-link text-white fw-bold" href="#">Carreras</a></li>
+                    <li class="nav-item"><a class="nav-link text-white fw-bold" href="#">Investigación</a></li>
+                    <li class="nav-item"><a class="nav-link text-white fw-bold" href="#">Reglamentos</a></li>
+                    <li class="nav-item"><a class="nav-link text-white fw-bold" href="#">SGC</a></li>
+                    <li class="nav-item"><a class="nav-link text-white fw-bold" href="#">E-Mail</a></li>
+                    <li class="nav-item"><a class="nav-link text-white fw-bold" href="#">Moodle</a></li>
+                    <li class="nav-item"><a class="nav-link text-white fw-bold" href="#">E-Libro</a></li>
+                    <li class="nav-item"><a class="nav-link text-white fw-bold" href="#">Certificación</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+ <!-- 4. TABLA DE REGLAMENTOS -->
+    <section class="container py-5 my-3">
+        <div class="text-center mb-4">
+            <h2 class="fw-normal" style="color: #1b396b; font-size: 2rem;">Reglamentos</h2>
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <table class="table table-bordered text-center align-middle mb-0" style="border-color: #dee2e6; font-size: 0.95rem;">
+                    <thead class="text-white" style="background-color: #2b2b2b;">
+                        <tr>
+                            <th class="text-start py-3 px-4" style="width: 50%;">Documento</th>
+                            <th class="py-3" style="width: 25%;">Archivo</th>
+                            <th class="py-3" style="width: 25%;">Actualizado</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-secondary">
+                        <tr>
+                            <td class="text-start py-3 px-4">Reglamento de Estudiantes del TecNM</td>
+                            <td><a href="reglamento_estudiantes.pdf" target="_blank" class="btn btn-primary btn-sm fw-bold px-3 shadow-sm" style="background-color: #0d6efd;">Ver PDF</a></td>
+                            <td>23/09/2026</td>
+                        </tr>
+                        <tr>
+                            <td class="text-start py-3 px-4">Reglamento del Laboratorio de Cómputo</td>
+                            <td><a href="laboratorio_computo.pdf" target="_blank" class="btn btn-primary btn-sm fw-bold px-3 shadow-sm" style="background-color: #0d6efd;">Ver PDF</a></td>
+                            <td>23/09/2026</td>
+                        </tr>
+                        <tr>
+                            <td class="text-start py-3 px-4">Lineamientos Académico-Administrativos</td>
+                            <td><a href="lineamientos.pdf" target="_blank" class="btn btn-primary btn-sm fw-bold px-3 shadow-sm" style="background-color: #0d6efd;">Ver PDF</a></td>
+                            <td>23/09/2026</td>
+                        </tr>
+                        <tr>
+                            <td class="text-start py-3 px-4">Lenguaje Incluyente</td>
+                            <td><a href="lenguaje.pdf" target="_blank" class="btn btn-primary btn-sm fw-bold px-3 shadow-sm" style="background-color: #0d6efd;">Ver PDF</a></td>
+                            <td>23/09/2026</td>
+                        </tr>
+                        <tr>
+                            <td class="text-start py-3 px-4">Manual de Organización</td>
+                            <td><a href="manual.pdf" target="_blank" class="btn btn-primary btn-sm fw-bold px-3 shadow-sm" style="background-color: #0d6efd;">Ver PDF</a></td>
+                            <td>23/09/2026</td>
+                        </tr>
+                        <tr>
+                            <td class="text-start py-3 px-4">Colección de Manuales Administrativos</td>
+                            <td><a href="coleccion.pdf" target="_blank" class="btn btn-primary btn-sm fw-bold px-3 shadow-sm" style="background-color: #0d6efd;">Ver PDF</a></td>
+                            <td>23/09/2026</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 5. SITIOS DE INTERÉS -->
+    <section class="container py-4 my-2 border-top">
+        <div class="text-center mb-4">
+            <h2 class="fw-normal text-secondary" style="font-size: 2.5rem;">Sitios de Interés</h2>
+        </div>
+        <div class="row row-cols-2 row-cols-md-3 row-cols-lg-6 gap-1 align-items-center justify-content-center text-center">
+            <div class="col"><a href="#"><img src="CONACYT.png" class="img-fluid grayscale-hover" style="max-height: 70px;"></a></div>
+            <div class="col"><a href="#"><img src="CONRICYT.png" class="img-fluid grayscale-hover" style="max-height: 60px;"></a></div>
+            <div class="col"><a href="#"><img src="INAI.png" class="img-fluid grayscale-hover" style="max-height: 60px;"></a></div>
+            <div class="col"><a href="#"><img src="PNT.png" class="img-fluid grayscale-hover" style="max-height: 70px;"></a></div>
+            <div class="col"><a href="#"><img src="contraloria.png" class="img-fluid grayscale-hover" style="max-height: 70px;"></a></div>
+            <div class="col"><a href="#"><img src="igualdad.png" class="img-fluid grayscale-hover" style="max-height: 75px;"></a></div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
